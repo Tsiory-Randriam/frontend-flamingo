@@ -1,76 +1,81 @@
-import photoAtelier from "../assets/images/photos/img-8235.jpg";
+import { Laptop, Palette, Code2, Sparkles } from 'lucide-react';
+import Badge from './components/ui/Badge';
+import IconBubble from './components/ui/IconBubble';
+import gccImage from './assets/image/girl-can-code.jpg';
+
+const gccItems = [
+  {
+    icon: Laptop,
+    title: 'Informatique & bureautique',
+    text: "Maîtriser les bases de l'ordinateur et les outils bureautiques du quotidien.",
+  },
+  {
+    icon: Palette,
+    title: 'Design graphique & UX/UI',
+    text: 'Créer des visuels et concevoir des interfaces utiles et esthétiques.',
+  },
+  {
+    icon: Code2,
+    title: 'Code & programmation',
+    text: 'Apprendre à coder pas à pas et donner vie à ses propres projets.',
+  },
+  {
+    icon: Sparkles,
+    title: 'Formation de 3 mois',
+    text: "Un parcours complet dans un environnement d'apprentissage, de partage et de créativité.",
+  },
+];
 
 export default function GirlsCanCode() {
-    return(
-        <div className="Girl">
+  return (
+    <section
+      id="girls-can-code"
+      className="border-t border-white/10 bg-[radial-gradient(circle_at_80%_0%,#231b1e_0%,#150f11_60%)] px-4 py-16 font-['Nunito',sans-serif] text-white sm:px-6 md:py-20"
+    >
+      <div className="mx-auto max-w-[1100px]">
+        <div className="grid items-center gap-10 md:grid-cols-2">
+          <div>
+            <Badge>Programme · Girls Can Code 2024</Badge>
 
+            <h2 className="mb-4 font-['Baloo_2',sans-serif] text-[1.6rem] font-bold leading-tight sm:text-3xl">
+              <span className="text-[#ff3d81]">Girls Can Code</span> : 3 mois
+              pour construire ton avenir numérique
+            </h2>
 
-      <section className="sec dk">
-        <div className="w">
-          <span className="tag">PROGRAMME - GIRLS CAN CODE 2024</span>
-          <div className="two">
-            <div>
-              <h2 style={{ fontSize: 'clamp(26px, 3.5vw, 38px)', marginBottom: '16px', lineHeight: '1.2' }}>
-                Girls Can Code : 3 mois pour construire ton avenir numérique
-              </h2>
-              <p style={{ fontSize: '14px', marginBottom: '24px', color: '#d9cfd1', lineHeight: '1.6' }}>
-                Girls Can Code (GCC) est le programme phare de l'Association Flamingo destiné aux jeunes filles de 15 à 25 ans. Pendant trois mois, les participantes découvrent le monde du numérique et développent de nouvelles compétences dans un environnement d'apprentissage, de partage et de créativité.
-              </p>
+            <p className="mb-6 text-sm leading-7 text-[#b5adb0]">
+              Girls Can Code (GCC) est le programme phare de l'Association
+              Flamingo destiné aux jeunes filles de 15 à 25 ans. Pendant trois
+              mois, les participantes découvrent le monde du numérique et
+              développent de nouvelles compétences dans un environnement
+              d'apprentissage, de partage et de créativité.
+            </p>
 
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-
-                {/* Item 1 */}
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                  <div className="ico" style={{ flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>💻</div>
-                  <div style={{ display: 'flex', flexDirection: 'column' }}>
-                    <b style={{ color: '#ffffff', fontSize: '15px', fontWeight: 700, marginBottom: '2px' }}>Informatique & bureautique</b>
-                    <small style={{ color: '#a09a9c', fontSize: '13px' }}>Maîtriser les bases de l'ordinateur et les outils bureautiques du quotidien.</small>
+            <ul className="space-y-4">
+              {gccItems.map(({ icon, title, text }) => (
+                <li key={title} className="flex items-start gap-3">
+                  <IconBubble icon={icon} className="h-8 w-8" />
+                  <div>
+                    <h3 className="text-[13px] font-bold">{title}</h3>
+                    <p className="text-xs leading-relaxed text-[#a39b9e]">
+                      {text}
+                    </p>
                   </div>
-                </div>
-
-                {/* Item 2 */}
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                  <div className="ico" style={{ flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>🎨</div>
-                  <div style={{ display: 'flex', flexDirection: 'column' }}>
-                    <b style={{ color: '#ffffff', fontSize: '15px', fontWeight: 700, marginBottom: '2px' }}>Design graphique & UI/UX</b>
-                    <small style={{ color: '#a09a9c', fontSize: '13px' }}>Créer des visuels et concevoir des interfaces utiles et esthétiques.</small>
-                  </div>
-                </div>
-
-                {/* Item 3 */}
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                  <div className="ico" style={{ flexShrink: 0, fontWeight: 'bold', fontSize: '13px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    &lt;/&gt;
-                  </div>
-                  <div style={{ display: 'flex', flexDirection: 'column' }}>
-                    <b style={{ color: '#ffffff', fontSize: '15px', fontWeight: 700, marginBottom: '2px' }}>Code & programmation</b>
-                    <small style={{ color: '#a09a9c', fontSize: '13px' }}>Apprendre à coder pas à pas et donner vie à ses propres projets.</small>
-                  </div>
-                </div>
-
-                {/* Item 4 */}
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                  <div className="ico" style={{ flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>✨</div>
-                  <div style={{ display: 'flex', flexDirection: 'column' }}>
-                    <b style={{ color: '#ffffff', fontSize: '15px', fontWeight: 700, marginBottom: '2px' }}>Formation de 3 mois</b>
-                    <small style={{ color: '#a09a9c', fontSize: '13px' }}>Un parcours complet dans un environnement d'apprentissage, de partage et de créativité.</small>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-            <div className="im round" style={{ boxShadow: '0 0 30px rgba(255,45,120,0.3)', border: '1px solid rgba(255,45,120,0.4)', overflow: 'hidden' }}>
-              <img src={photoAtelier} alt="Atelier Girls Can Code" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-            </div>
+                </li>
+              ))}
+            </ul>
           </div>
 
-          <p style={{ textAlign: 'left', marginTop: '40px', fontStyle: 'italic', color: 'var(--pink)', fontWeight: 700, fontSize: '15px' }}>
-            Parce que le numérique est aussi notre avenir.
-          </p>
+          {/* Image avec halo rose */}
+          <div className="overflow-hidden rounded-3xl border border-white/10 shadow-[0_0_60px_rgba(255,61,129,0.3)]">
+            <img
+              src={gccImage}
+              alt="Participantes du programme Girls Can Code 2024 autour d'un ordinateur"
+              loading="lazy"
+              className="h-full w-full object-cover"
+            />
+          </div>
         </div>
-      </section>
-        </div>
-    )
+      </div>
+    </section>
+  );
 }

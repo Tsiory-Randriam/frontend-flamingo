@@ -1,4 +1,4 @@
-import { Mail } from 'lucide-react';
+//import { Mail } from 'lucide-react';
 import './App.css';
 import Hero from './Hero.jsx';
 import Chiffre from './Chiffre.jsx';
@@ -6,12 +6,13 @@ import ChoixImage from './ChoixImage.jsx';
 import A_Propos from './A_propos.jsx';
 import Action from './Action.jsx';
 import Citation from './Citation.jsx';
-import SendEmail from './components/SendEmail.jsx';
+//import SendEmail from './components/SendEmail.jsx';
 import Contact from './Contact.jsx';
 import Galerie from './Galerie.jsx';
 import CodHerBus from './CodHerBus.jsx';
 import Steaminist from './Steaminist.jsx';
-
+import ContactButton from './components/ContactButton.jsx';
+import GirlsCanCode from './GirlsCanCode.jsx';
 export default function App() {
   return (
     <>
@@ -46,10 +47,14 @@ export default function App() {
             <a href="#contact">Contact</a>
           </li>
         </ul>
-        <div className="note">
+        <div className="contact">
           <a href="#contact">
-            <Mail size={14} />
-            <span style={{ margin: '0 0.5rem' }}> nous écrire </span>
+            <ContactButton
+              to='randriamampiononatsiory@gmail.com'
+              subject=''
+              body=''
+              label='Nous contacter'
+            />
           </a>
         </div>
       </nav>
@@ -76,14 +81,14 @@ export default function App() {
         <div id="steamnist">
           <Steaminist />
         </div>
+        <div id="girls-can-code">
+          <GirlsCanCode />
+        </div>
         <div id="galerie">
           <Galerie />
         </div>
         <div id="contact">
           <Contact />
-        </div>
-        <div id="contact" className="contact">
-          <SendEmail />
         </div>
       </article>
     </>
