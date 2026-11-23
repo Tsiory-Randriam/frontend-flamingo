@@ -35,10 +35,10 @@ export default function App() {
             <a href="#nos_action">Nos actions</a>
           </li>
           <li>
-            <a href="#">codHer-Bus</a>
+            <a href="#CodherBus">codHer-Bus</a>
           </li>
           <li>
-            <a href="#">Galerie</a>
+            <a href="#galerie">Galerie</a>
           </li>
           <li>
             <a href="#apropos">Valeurs</a>
