@@ -14,7 +14,7 @@
 .galerie .slick-prev:before,
 .galerie .slick-next:before {
   font-size: 40px;
-  color: rgb(255, 255, 255);
+  color: rgb(234, 54, 84);
   opacity: 0.8;
 }
 .galerie .slick-prev:hover:before,
@@ -24,7 +24,7 @@
 
 /* Points */
 .galerie .slick-dots li button:before {
-  color: pink;
+  color: darck;
   opacity: 0.5;
   font-size: 10px;
 }

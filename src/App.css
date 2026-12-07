@@ -100,9 +100,6 @@ nav li a {
   object-fit: cover;
 }
 
-/* =================================
-   RESPONSIVE : PETITS ORDINATEURS
-================================= */
 
 @media screen and (max-width: 1200px) {
   nav {
