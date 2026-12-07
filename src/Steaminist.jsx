@@ -59,7 +59,7 @@ export default function Steaminist() {
         <p className="mb-8 max-w-[850px] text-sm leading-7 text-[#b5adb0]">
           Porté par l'Association Flamingo en décembre 2023, Steaminist a réuni
           des élèves de collège et de lycée autour d'un parcours découverte
-          mêlant sciences, technologie, ingénierie, mathématiques et arts — pour
+          mêlant sciences, technologie, ingénierie, mathématiques et arts pour
           éveiller les vocations et montrer que chaque discipline est
           accessible à toutes et à tous.
         </p>

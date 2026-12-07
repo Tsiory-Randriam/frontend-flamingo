@@ -24,12 +24,12 @@
 
 /* Points */
 .galerie .slick-dots li button:before {
-  color: white;
+  color: pink;
   opacity: 0.5;
   font-size: 10px;
 }
 .galerie .slick-dots li.slick-active button:before {
-  color: white;
+  color: pink;
   opacity: 1;
 }
 #galerie-title {
